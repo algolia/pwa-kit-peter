@@ -42,7 +42,7 @@
         "eslint-plugin-react-hooks": "^4.6.0",
         "eslint-plugin-use-effect-no-deps": "^1.1.2",
         "jsdom": "^22.1.0",
-        "lerna": "^6.6.1",
+        "lerna": "^9.0.7",
         "prettier": "^2.8.6",
         "semver": "^7.5.2",
         "shelljs": "^0.9.2",
